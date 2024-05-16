@@ -4,6 +4,6 @@ Marvel: Ultimate Alliance is a 2006 [action role-playing](https://en.wikipedia.o
 
 Ultimate Alliance is set within the fictional [Marvel Universe](https://en.wikipedia.org/wiki/Marvel_Universe) and features many of the [superheroes](https://en.wikipedia.org/wiki/Superhero), [supervillains](https://en.wikipedia.org/wiki/Supervillain), and supporting characters that appear in publications by [Marvel Comics](https://en.wikipedia.org/wiki/Marvel_Comics). It shares many similarities with Raven Software's previous Marvel titles, [X-Men Legends](https://en.wikipedia.org/wiki/X-Men_Legends) and [X-Men Legends II: Rise of Apocalypse](https://en.wikipedia.org/wiki/X-Men_Legends_II:_Rise_of_Apocalypse), in that it allows players to select from its vast cast to create the ultimate superhero team. The game features an original plot in which the heroes of the Marvel Universe must join forces to defeat [Doctor Doom](https://en.wikipedia.org/wiki/Doctor_Doom) and his [Masters of Evil](https://en.wikipedia.org/wiki/Masters_of_Evil) and foil their plans for global domination.
 
-````DLC```
+```DLC```
 
 ![Ultimate_alliance](https://github.com/DiegoRicko/avengers/assets/169855013/2c38b185-a0f8-4256-b4ce-1c90fcfab1cd)
